@@ -1,0 +1,15 @@
+# Utilizar la imagen oficial de MySQL 8.0 como base
+FROM mysql:8.0
+
+# Puerto en el que escuchará el contenedor (interno)
+EXPOSE 3306
+
+# Variables de entorno para configurar la base de datos inicial, usuario y contraseña
+# Nota: En un entorno real de producción, las contraseñas no van en texto plano aquí.
+ENV MYSQL_DATABASE=mydatabase
+ENV MYSQL_USER=myuser
+ENV MYSQL_PASSWORD=password
+ENV MYSQL_ROOT_PASSWORD=rootpassword
+
+# Copiar scripts de inicialización si los tuvieras (opcional)
+# COPY ./init.sql /docker-entrypoint-initdb.d/

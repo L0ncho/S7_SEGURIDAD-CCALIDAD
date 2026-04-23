@@ -1,0 +1,3 @@
+INSERT IGNORE INTO user (id, username, password, email, enabled) VALUES (1, 'prueba', '{noop}123456', 'prueba@veterinaria.cl', true);
+INSERT IGNORE INTO user (id, username, password, email, enabled) VALUES (2, 'admin', '{noop}admin123', 'admin@veterinaria.cl', true);
+INSERT IGNORE INTO user (id, username, password, email, enabled) VALUES (3, 'medico', '{noop}medico123', 'medico@veterinaria.cl', true);
